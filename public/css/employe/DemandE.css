@@ -1,0 +1,147 @@
+/* --- Container --- */
+.container {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 40px;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 6px 30px rgba(0,0,0,0.08);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* --- Titre principal --- */
+.container h2 {
+    font-size: 2.4rem;
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    font-weight: 700;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* --- Sous-titres --- */
+.container h4 {
+    margin-top: 40px;
+    font-size: 1.6rem;
+    color: #34495e;
+    font-weight: 600;
+    border-left: 6px solid #3498db;
+    padding-left: 12px;
+}
+
+/* --- Infos solde --- */
+.container > div b {
+    color: #27ae60;
+    font-size: 1.2rem;
+}
+
+/* --- Alertes succès --- */
+.alert-success {
+    margin: 20px 0;
+    padding: 15px 20px;
+    background: #eafaf1;
+    border-left: 6px solid #27ae60;
+    border-radius: 10px;
+    font-weight: 500;
+    color: #2e7d32;
+}
+
+/* --- Formulaire --- */
+form {
+    margin-top: 20px;
+}
+
+form div {
+    margin-bottom: 20px;
+}
+
+form label {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #2c3e50;
+    display: block;
+    margin-bottom: 8px;
+}
+
+form input, 
+form select, 
+form textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #dce3eb;
+    border-radius: 12px;
+    font-size: 1rem;
+    background: #f9fbfd;
+    transition: all 0.2s;
+}
+
+form input:focus, 
+form select:focus, 
+form textarea:focus {
+    outline: none;
+    border-color: #3498db;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.25);
+}
+
+/* --- Bouton Envoyer --- */
+form button {
+    padding: 14px 28px;
+    background: linear-gradient(90deg, #3498db, #2ecc71);
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(52,152,219,0.3);
+    transition: transform 0.2s, background 0.2s;
+}
+form button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(90deg, #2c80b4, #27ae60);
+}
+
+/* --- Tableau --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+}
+
+/* Header */
+table thead tr {
+    background: linear-gradient(90deg, #2c3e50, #3498db);
+    color: #fff;
+    font-size: 1.1rem;
+}
+table th {
+    padding: 16px;
+    text-align: left;
+    font-weight: 600;
+}
+
+/* Rows */
+table td {
+    padding: 14px 16px;
+    font-size: 1rem;
+    border-bottom: 1px solid #ecf0f1;
+}
+tbody tr:nth-child(even) { background: #f7fbff; }
+tbody tr:nth-child(odd)  { background: #ffffff; }
+
+/* --- Badges Statut --- */
+.badge {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+.bg-warning { background: #ffeb99; color: #8a6d00; }
+.bg-success { background: #b7f5c7; color: #1e7e34; }
+.bg-danger  { background: #ffc1c1; color: #a71d2a; }
+.bg-secondary { background: #e0e0e0; color: #333; }

@@ -1,0 +1,158 @@
+body {
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    background: #f7fafd;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    background: #fff;
+    margin: 40px auto;
+    padding: 32px 28px;
+    border-radius: 18px;
+    box-shadow: 0 4px 24px #d2e3ec44, 0 1.5px 3px #fff inset;
+    max-width: 950px;
+}
+
+h2, h3 {
+    text-align: center;
+    font-weight: 700;
+    color: #3498db;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 8px #e0eaff;
+    margin-bottom: 28px;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-top: 0;
+}
+h3 {
+    font-size: 1.3rem;
+    margin-top: 32px;
+    margin-bottom: 18px;
+}
+
+/* --- Formulaire Année --- */
+.Annee {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin: 0 0 24px 0;
+    background: #eaf3fb;
+    padding: 18px 24px;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px #dde8f6a3;
+    font-size: 1rem;
+    flex-wrap: wrap;
+}
+
+form label {
+    font-size: 1.08rem;
+    color: #2d6cb3;
+    font-weight: 600;
+    margin-right: 12px;
+}
+form select {
+    padding: 12px 18px;
+    border-radius: 8px;
+    border: none;
+    background: #f7fafd;
+    font-size: 15px;
+    box-shadow: 2px 2px 8px #dde8f6, -2px -2px 8px #fff;
+    transition: box-shadow 0.2s, background 0.2s;
+}
+form select:focus {
+    outline: none;
+    background: #fff;
+    box-shadow: 0 0 0 2px #3498db;
+}
+form button {
+    padding: 10px 22px;
+    background: linear-gradient(90deg, #2c3e50  0%, #3a7bd5 100%);
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 6px #dde8f6a3;
+    transition: background 0.2s, transform 0.2s;
+}
+form button:hover {
+    background: linear-gradient(90deg, #217dbb 0%, #50b5eb 100%);
+    transform: scale(1.04);
+}
+
+/* --- Tableau Utilisateurs & Demandes --- */
+table {
+    width: 100%;
+    background: #f7fafd;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 2px 18px #dde8f6a3;
+    border: none;
+    margin-bottom: 32px;
+}
+
+/* ✅ En-tête */
+thead tr {
+    background: linear-gradient(90deg, #2c3e50  0%, #3a7bd5 100%);
+    color: #fff;
+    font-size: 16px;
+}
+
+table th, table td {
+    padding: 15px 12px;
+    text-align: left;
+    border-bottom: 1px solid #e4e9f2;
+    font-size: 1rem;
+}
+
+table th {
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    background: linear-gradient(90deg, #2c3e50  0%, #3a7bd5 100%);
+    color: #fff;
+    text-shadow: 0 1px 8px #3a7bd522;
+}
+
+table tr:nth-child(even) {
+    background: #eaf3fb;
+}
+table tr:nth-child(odd) {
+    background: #f7fafd;
+}
+
+table td:last-child {
+    text-align: left;
+}
+
+/* --- Badge Statut --- */
+.badge {
+    padding: 6px 12px;
+    border-radius: 12px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: inline-block;   /* ✅ force le badge à rester sur une seule ligne */
+    white-space: nowrap;     /* ✅ empêche la coupure du texte */
+}
+.bg-warning {
+    background: #ffefb3 !important;
+    color: #a97c00 !important;
+}
+.bg-success {
+    background: #dafbe1 !important;
+    color: #219150 !important;
+}
+.bg-danger {
+    background: #ffe6e6 !important;
+    color: #d7263d !important;
+}
+
+
+table td:last-child {
+    font-weight: 600;
+}
+

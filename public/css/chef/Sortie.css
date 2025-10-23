@@ -1,0 +1,76 @@
+/* ✅ Container principal */
+.container {
+    background: #fff;
+    padding: 30px 35px;
+    border-radius: 18px;
+    box-shadow: 0 8px 26px rgba(0,0,0,0.1);
+    margin-top: 30px;
+}
+
+/* ✅ Titre */
+.container h2 {
+    margin-bottom: 25px;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #2c3e50;
+    border-left: 8px solid #3498db;
+    padding-left: 14px;
+}
+
+/* ✅ Message info (aucun employé) */
+.alert {
+    background: #eef6fd;
+    color: #2c3e50;
+    padding: 18px 22px;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    box-shadow: inset 0 2px 6px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+}
+
+/* ✅ Tableau */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 1.05rem;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 6px 22px rgba(0,0,0,0.08);
+}
+
+/* ✅ En-tête */
+thead tr {
+    background: linear-gradient(90deg, #2c3e50  0%, #3a7bd5 100%);
+    color: #fff;
+    font-size: 16px;
+}
+thead th {
+    padding: 18px 16px;
+    text-align: left;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+/* ✅ Corps du tableau */
+tbody td {
+    padding: 16px 18px;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 1rem;
+}
+
+tbody tr:nth-child(even) {
+    background: #f9fbfc;
+}
+
+tbody tr:hover {
+    background: #eef6fd;
+    transition: 0.25s;
+}
+
+/* ✅ Alignement pour email */
+tbody td:nth-child(4) {
+    font-family: 'Courier New', monospace;
+    font-size: 0.95rem;
+    color: #2c3e50;
+}

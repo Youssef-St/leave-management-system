@@ -1,0 +1,190 @@
+
+
+.container {
+    background: #fff;
+    margin: 40px auto;
+    padding: 32px 28px;
+    border-radius: 18px;
+    box-shadow: 0 4px 24px #d2e3ec44, 0 1.5px 3px #fff inset;
+    max-width: 1000px;
+}
+
+h3 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #3498db;
+    margin-bottom: 28px;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 8px #e0eaff;
+}
+
+/* --- Formulaire Année --- */
+form.Annee {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin: 36px 0 20px 0;
+    background: #eaf3fb;
+    padding: 18px 24px;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px #dde8f6a3;
+}
+
+form.Annee label {
+    font-size: 1.08rem;
+    color: #2d6cb3;
+    font-weight: 600;
+    margin-right: 12px;
+}
+
+form.Annee .form-select {
+    padding: 12px 18px;
+    border-radius: 8px;
+    border: none;
+    background: #f7fafd;
+    font-size: 15px;
+    box-shadow: 2px 2px 8px #dde8f6, -2px -2px 8px #fff;
+    transition: box-shadow 0.2s, background 0.2s;
+}
+form.Annee .form-select:focus {
+    outline: none;
+    background: #fff;
+    box-shadow: 0 0 0 2px #3498db;
+}
+
+/* --- Table --- */
+.table {
+    width: 100%;
+    background: #f7fafd;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 2px 18px #dde8f6a3;
+}
+
+.table thead tr {
+    background: linear-gradient(90deg, #2c3e50  0%, #3a7bd5 100%);
+    color: #fff;
+    font-size: 1.08rem;
+}
+
+.table th, .table td {
+    padding: 15px 12px;
+    text-align: left;
+    border-bottom: 1px solid #e4e9f2;
+    font-size: 1rem;
+}
+
+.table th {
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    background: linear-gradient(90deg, #2c3e50  0%, #3a7bd5 100%);
+    color: #fff;
+    text-shadow: 0 1px 8px #3a7bd522;
+}
+
+th.ici{
+
+    width: 40px;
+}
+
+.table tbody tr {
+    transition: background 0.18s;
+}
+.table tbody tr:hover {
+    background: #eaf3fb;
+}
+
+.table td:last-child {
+    text-align: center;
+}
+
+/* --- Badge Statut --- */
+.badge {
+    padding: 6px 12px;
+    border-radius: 12px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: inline-block;   /* ✅ force le badge à rester sur une seule ligne */
+    white-space: nowrap;     /* ✅ empêche la coupure du texte */
+}
+.bg-warning {
+    background: #ffefb3 !important;
+    color: #a97c00 !important;
+}
+.bg-success {
+    background: #dafbe1 !important;
+    color: #219150 !important;
+}
+.bg-danger {
+    background: #ffe6e6 !important;
+    color: #d7263d !important;
+}
+
+/* --- Formulaire Action sur Demande --- */
+form.demandeC {
+    background: #f5f9ff;
+    padding: 12px 16px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #dde8f6a3;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form.demandeC .form-select {
+    border-radius: 6px;
+    border: none;
+    padding: 8px 16px;
+    background: #f0f4fa;
+    font-size: 0.97rem;
+    box-shadow: 2px 2px 8px #dde8f6, -2px -2px 8px #fff;
+    transition: box-shadow 0.2s, background 0.2s;
+}
+form.demandeC .form-select:focus {
+    outline: none;
+    background: #fff;
+    box-shadow: 0 0 0 2px #3498db;
+}
+
+form.demandeC .form-control {
+    border-radius: 6px;
+    border: none;
+    padding: 9px 16px;
+    background: #f0f4fa;
+    font-size: 0.97rem;
+    box-shadow: 2px 2px 8px #dde8f6, -2px -2px 8px #fff;
+    transition: box-shadow 0.2s, background 0.2s;
+}
+form.demandeC .form-control:focus {
+    outline: none;
+    background: #fff;
+    box-shadow: 0 0 0 2px #3498db;
+}
+
+form.demandeC .btn-primary {
+    padding: 8px 0;
+    background: linear-gradient(90deg, #3498db 0%, #6dd5fa 100%);
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    font-size: 0.96rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 6px #dde8f6a3;
+    transition: background 0.2s, transform 0.2s;
+}
+form.demandeC .btn-primary:hover {
+    background: linear-gradient(90deg, #217dbb 0%, #50b5eb 100%);
+    transform: scale(1.04);
+}
+
+/* --- Empty Row --- */
+.table td.text-center {
+    color: #b3b3b3;
+    font-size: 1.05rem;
+    font-style: italic;
+    background: #f5f9ff;
+}
+
